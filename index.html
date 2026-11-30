@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Friday Afternoon Alibi</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: "SF Mono", "Cascadia Code", Menlo, Consolas, "Liberation Mono", monospace;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 24px 32px;
+  }
+  .sheet {
+    width: 100%;
+    max-width: 960px;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    background: #161b22;
+    overflow: hidden;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 18px;
+    background: #21262d;
+    border-bottom: 1px solid #30363d;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: #8b949e;
+  }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .dot.r { background: #f85149; } .dot.y { background: #d29922; } .dot.g { background: #3fb950; }
+  .bar .title { margin-left: 8px; color: #e6edf3; font-weight: 700; }
+  .bar .time { margin-left: auto; color: #d29922; }
+  .body { padding: 44px 48px 36px; }
+  .kicker {
+    font-size: 13px;
+    letter-spacing: 0.28em;
+    color: #58a6ff;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .line {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    line-height: 1.35;
+    font-weight: 700;
+    color: #f0f6fc;
+  }
+  .line .log { color: #3fb950; }
+  .line .quit { color: #f85149; }
+  .line .monday { color: #d29922; }
+  .facts {
+    margin-top: 36px;
+    border-top: 1px solid #30363d;
+    padding-top: 22px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 32px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .facts .k { color: #8b949e; letter-spacing: 0.12em; font-size: 11px; text-transform: uppercase; }
+  .facts .v { color: #e6edf3; }
+  .facts .v.bad { color: #f85149; }
+  .facts .v.warn { color: #d29922; }
+  .foot {
+    padding: 16px 48px 22px;
+    font-size: 12px;
+    color: #8b949e;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .foot a { color: #58a6ff; text-decoration: none; }
+  @media (max-width: 640px) {
+    .bar { font-size: 11px; }
+    .bar .title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .bar .time { flex-shrink: 0; }
+    .body { padding: 28px 22px; }
+    .line { font-size: 27px; }
+    .facts { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="bar">
+      <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="title">incident-report — friday-afternoon.log</span>
+      <span class="time">FRI 4:59 PM</span>
+    </div>
+    <div class="body">
+      <p class="kicker">The Friday Afternoon Alibi</p>
+      <p class="line"><span class="log">Per the logs,</span> I only told the database it was Friday, 4:59 PM. It heard &lsquo;have a good weekend&rsquo; and <span class="quit">quit on the spot</span> &mdash; backups included. <span class="monday">See you Monday.</span></p>
+      <div class="facts">
+        <div><div class="k">Broken</div><div class="v bad">Production database</div></div>
+        <div><div class="k">Cause</div><div class="v">Wished it a happy Friday</div></div>
+        <div><div class="k">Backups</div><div class="v warn">Resigned in solidarity</div></div>
+        <div><div class="k">Fix scheduled</div><div class="v">Monday. Obviously.</div></div>
+      </div>
+    </div>
+    <div class="foot">
+      <span>make.fun &middot; The Friday Afternoon Alibi &middot; $2 USDC</span>
+      <span><a href="https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d">make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d</a></span>
+    </div>
+  </main>
+</body>
+</html>
