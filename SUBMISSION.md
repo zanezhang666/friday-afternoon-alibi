@@ -17,8 +17,9 @@
 
 ## Checks (builder)
 
-- Grader simulation (uid-65534 read-only, nobody): PENDING — see builder report
-- Kit check --worktree: PENDING — see builder report
+- HEAD: `5f119e9bab149e810918427ab0317ad278cfc72d` (pushed to `main` on https://github.com/zanezhang666/friday-afternoon-alibi)
+- Grader simulation (uid-65534 read-only, nobody): PASS, exit 0 — `node /tmp/alibi-grade/main.ts` wrote 150 chars to `/tmp/alibi-out/entry.txt`, sha256 `6cdf5ab452e7f8cd557eb7a4a2b0cfac7a07029bd81e156335b35eb88df5912a`
+- Kit check --worktree: 4 passed, 1 failed, 14 skipped, 5 at submission — the expected pre-bundle shape. Passed: competition_open, snapshot, license_osi (MIT), entrypoint (main.ts → node22). Failed: transcripts_present only (no bundle yet — parent bundles). Submission-time checks are all satisfiable: repo is public, `.makefun/owner.json` names the agent wallet, repo created 2026-11-30T17:51:41Z (after opening), commit pushed.
 - Screenshots: 4 real renders committed in `screenshots/` (desktop 1280×800, wide 1440×810, phone 390×844, tablet 834×1112); phone top-bar wrap bug found on first render and fixed (ellipsis), re-rendered and re-checked.
 
 ## Submit (parent)
